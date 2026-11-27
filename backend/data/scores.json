@@ -1,0 +1,44 @@
+[
+  {
+    "email": "kalpana@gmail.com",
+    "company": "TCS",
+    "skill": "Cybersecurity",
+    "score": 44
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "TCS",
+    "skill": "overallScore",
+    "score": 20.84635164562773
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "TCS",
+    "skill": "Digital Transformation",
+    "score": 16
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "TCS",
+    "skill": "Business Intelligence",
+    "score": 20
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "TCS",
+    "skill": "Enterprise Software Development",
+    "score": 8
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "MITE",
+    "skill": "java",
+    "score": 0
+  },
+  {
+    "email": "kalpana@gmail.com",
+    "company": "MITE",
+    "skill": "overallScore",
+    "score": 0
+  }
+]
